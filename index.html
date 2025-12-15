@@ -1,0 +1,1266 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Shuttle Pro - Toko Online Perlengkapan Badminton Terlengkap dan Terpercaya. Raket, Sepatu, Shuttlecock, Tas, dan Pakaian Badminton Berkualitas.">
+    <meta name="keywords"
+        content="badminton, raket badminton, sepatu badminton, shuttlecock, tas badminton, perlengkapan badminton">
+    <meta name="author" content="Shuttle Pro">
+    <title>Shuttle Pro - Katalog Badminton Premium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Promo Popup -->
+    <div class="popup-overlay" id="promoPopup">
+        <div class="popup-container">
+            <button class="popup-close" id="closePopup">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="popup-content">
+                <div class="popup-badge">🔥 PROMO SPESIAL</div>
+                <h2>DISKON AKHIR TAHUN!</h2>
+                <div class="popup-discount">UP TO 50% OFF</div>
+                <p>Dapatkan diskon hingga 50% untuk semua produk badminton! Promo berlaku hingga <strong>31 Desember
+                        2025</strong></p>
+                <div class="popup-features">
+                    <span><i class="fas fa-check-circle"></i> Gratis Ongkir</span>
+                    <span><i class="fas fa-check-circle"></i> Garansi Resmi</span>
+                    <span><i class="fas fa-check-circle"></i> COD Tersedia</span>
+                </div>
+                <a href="#products" class="popup-btn" id="shopNowBtn">
+                    <i class="fas fa-shopping-cart"></i> Belanja Sekarang
+                </a>
+            </div>
+            <div class="popup-image">
+                <img src="images/hero/promo-banner.jpg" alt="Promo Badminton">
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-shuttlecock"></i>
+                <span>Shuttle<span class="highlight">Pro</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Beranda</a></li>
+                <li><a href="#products">Produk</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#order" class="nav-btn">
+                    <i class="fas fa-shopping-bag"></i>
+                    Order Sekarang
+                </a>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-particles"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i>
+                    #1 Toko Badminton Online
+                </div>
+                <h1>Perlengkapan <span class="gradient-text">Badminton</span> Berkualitas Premium</h1>
+                <p>Temukan koleksi lengkap perlengkapan badminton terbaik dari brand ternama. Raket, sepatu,
+                    shuttlecock, dan aksesoris dengan harga terjangkau dan kualitas terjamin.</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">
+                        <i class="fas fa-th-large"></i>
+                        Lihat Katalog
+                    </a>
+                    <a href="#order" class="btn btn-secondary">
+                        <i class="fas fa-shopping-cart"></i>
+                        Order Sekarang
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">5000+</span>
+                        <span class="stat-label">Produk Terjual</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">1200+</span>
+                        <span class="stat-label">Pelanggan Puas</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Brand Resmi</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-wrapper">
+                    <img src="images/hero/hero-badminton.jpeg" alt="Badminton Equipment">
+                    <div class="floating-card card-1">
+                        <i class="fas fa-truck"></i>
+                        <span>Gratis Ongkir</span>
+                    </div>
+                    <div class="floating-card card-2">
+                        <i class="fas fa-shield-check"></i>
+                        <span>100% Original</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                    d="M0 120L60 105C120 90 240 60 360 45C480 30 600 30 720 37.5C840 45 960 60 1080 67.5C1200 75 1320 75 1380 75L1440 75V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z"
+                    fill="var(--bg-primary)" />
+            </svg>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck-fast"></i>
+                    </div>
+                    <h3>Pengiriman Cepat</h3>
+                    <p>Pengiriman ke seluruh Indonesia dalam 1-3 hari kerja</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>Produk Original</h3>
+                    <p>100% produk original dengan garansi resmi</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Support 24/7</h3>
+                    <p>Layanan customer service siap membantu kapan saja</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-rotate-left"></i>
+                    </div>
+                    <h3>Easy Return</h3>
+                    <p>Garansi tukar barang dalam 7 hari jika tidak sesuai</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Koleksi Kami</span>
+                <h2>Produk <span class="gradient-text">Unggulan</span></h2>
+                <p>Temukan perlengkapan badminton terbaik untuk meningkatkan performa permainan Anda</p>
+
+                <!-- Category Filter -->
+                <div class="category-filter" id="categoryFilter">
+                    <button class="filter-btn active" data-category="all">
+                        <i class="fas fa-th-large"></i> Semua
+                    </button>
+                    <button class="filter-btn" data-category="raket">
+                        <i class="fas fa-table-tennis-paddle-ball"></i> Raket
+                    </button>
+                    <button class="filter-btn" data-category="sepatu">
+                        <i class="fas fa-shoe-prints"></i> Sepatu
+                    </button>
+                    <button class="filter-btn" data-category="pakaian">
+                        <i class="fas fa-tshirt"></i> Pakaian
+                    </button>
+                    <button class="filter-btn" data-category="aksesoris">
+                        <i class="fas fa-screwdriver-wrench"></i> Aksesoris
+                    </button>
+                </div>
+            </div>
+
+            <div class="products-grid">
+                <!-- Product 1: Raket -->
+                <article class="product-card" data-aos="fade-up">
+                    <div class="product-badge">Best Seller</div>
+                    <div class="product-image">
+                        <img src="images/products/raket-astrox99.jpg" alt="Raket Badminton Yonex Astrox 99">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openOrderModal('Raket Yonex Astrox 99 Pro', 2850000)">
+                                <i class="fas fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Raket Badminton</div>
+                        <h3 class="product-title">Raket Yonex Astrox 99 Pro</h3>
+                        <p class="product-description">Raket premium dengan teknologi Rotational Generator System untuk
+                            smash yang powerful. Pilihan para pemain profesional dunia.</p>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span>(128 Reviews)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price-original">Rp 3.200.000</span>
+                                <span class="price-current">Rp 2.850.000</span>
+                            </div>
+                            <button class="btn-order" onclick="openOrderModal('Raket Yonex Astrox 99 Pro', 2850000)">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 2: Sepatu -->
+                <article class="product-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-badge new">New Arrival</div>
+                    <div class="product-image">
+                        <img src="images/products/sepatu-victor.jpg" alt="Sepatu Badminton Victor A960">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openOrderModal('Sepatu Victor A960', 1650000)">
+                                <i class="fas fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Sepatu Badminton</div>
+                        <h3 class="product-title">Sepatu Victor A960</h3>
+                        <p class="product-description">Sepatu badminton dengan teknologi cushioning terbaik untuk
+                            kenyamanan maksimal. Anti-slip dan ringan untuk gerakan cepat.</p>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span>(89 Reviews)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price-original">Rp 1.900.000</span>
+                                <span class="price-current">Rp 1.650.000</span>
+                            </div>
+                            <button class="btn-order" onclick="openOrderModal('Sepatu Victor A960', 1650000)">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 3: Shuttlecock -->
+                <article class="product-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="product-badge hot">Hot Deal</div>
+                    <div class="product-image">
+                        <img src="images/products/shuttlecock-rsl.jpg" alt="Shuttlecock RSL Supreme">
+                        <div class="product-overlay">
+                            <button class="quick-view"
+                                onclick="openOrderModal('Shuttlecock RSL Supreme (1 Slop)', 185000)">
+                                <i class="fas fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Shuttlecock</div>
+                        <h3 class="product-title">Shuttlecock RSL Supreme</h3>
+                        <p class="product-description">Shuttlecock bulu angsa premium grade A dengan durabilitas tinggi.
+                            Cocok untuk latihan dan pertandingan resmi. Isi 12 pcs per slop.</p>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span>(256 Reviews)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price-original">Rp 220.000</span>
+                                <span class="price-current">Rp 185.000</span>
+                            </div>
+                            <button class="btn-order"
+                                onclick="openOrderModal('Shuttlecock RSL Supreme (1 Slop)', 185000)">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 4: Tas -->
+                <article class="product-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="product-badge">Popular</div>
+                    <div class="product-image">
+                        <img src="images/products/tas-lining.jpg" alt="Tas Badminton Li-Ning">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openOrderModal('Tas Li-Ning 9 in 1 Thermal', 750000)">
+                                <i class="fas fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Tas Badminton</div>
+                        <h3 class="product-title">Tas Li-Ning 9 in 1 Thermal</h3>
+                        <p class="product-description">Tas raket thermal dengan kapasitas 9 raket. Dilengkapi
+                            compartment untuk sepatu, pakaian, dan aksesoris. Tahan air dan ergonomis.</p>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span>(67 Reviews)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price-original">Rp 950.000</span>
+                                <span class="price-current">Rp 750.000</span>
+                            </div>
+                            <button class="btn-order" onclick="openOrderModal('Tas Li-Ning 9 in 1 Thermal', 750000)">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 5: Pakaian -->
+                <article class="product-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="product-badge new">Limited</div>
+                    <div class="product-image">
+                        <img src="images/products/jersey-victor.jpg" alt="Jersey Badminton Victor">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openOrderModal('Jersey Victor Team Indonesia', 450000)">
+                                <i class="fas fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Pakaian Badminton</div>
+                        <h3 class="product-title">Jersey Victor Team Indonesia</h3>
+                        <p class="product-description">Jersey replika tim nasional Indonesia dengan teknologi dry-fit
+                            untuk kenyamanan bermain. Material premium dan jahitan rapi.</p>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span>(45 Reviews)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price-original">Rp 550.000</span>
+                                <span class="price-current">Rp 450.000</span>
+                            </div>
+                            <button class="btn-order" onclick="openOrderModal('Jersey Victor Team Indonesia', 450000)">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 6: Raket Victor -->
+                <article class="product-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-badge">Popular</div>
+                    <div class="product-image">
+                        <img src="images/products/raket-victor.png" alt="Raket Victor Thruster K Ryuga">
+                        <div class="product-overlay">
+                            <button class="quick-view"
+                                onclick="openOrderModal('Raket Victor Thruster K Ryuga', 2450000)">
+                                <i class="fas fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Raket Badminton</div>
+                        <h3 class="product-title">Raket Victor Thruster K Ryuga</h3>
+                        <p class="product-description">Raket signature Lee Zii Jia dengan PYROFIL dan HARD CORED
+                            TECHNOLOGY untuk kontrol dan power maksimal.</p>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span>(95 Reviews)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price-original">Rp 2.800.000</span>
+                                <span class="price-current">Rp 2.450.000</span>
+                            </div>
+                            <button class="btn-order"
+                                onclick="openOrderModal('Raket Victor Thruster K Ryuga', 2450000)">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 7: Raket Li-Ning -->
+                <article class="product-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="product-badge new">New</div>
+                    <div class="product-image">
+                        <img src="images/products/raket-lining.jpeg" alt="Raket Li-Ning Axforce 80">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openOrderModal('Raket Li-Ning Axforce 80', 2350000)">
+                                <i class="fas fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Raket Badminton</div>
+                        <h3 class="product-title">Raket Li-Ning Axforce 80</h3>
+                        <p class="product-description">Raket dengan TB-NANO technology untuk kekuatan dan ketahanan
+                            maksimal. Cocok untuk pemain offensive.</p>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span>(78 Reviews)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price-original">Rp 2.700.000</span>
+                                <span class="price-current">Rp 2.350.000</span>
+                            </div>
+                            <button class="btn-order" onclick="openOrderModal('Raket Li-Ning Axforce 80', 2350000)">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 8: Raket Yonex Nanoflare -->
+                <article class="product-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="product-badge hot">Hot</div>
+                    <div class="product-image">
+                        <img src="images/products/raket-nanoflare.jpg" alt="Raket Yonex Nanoflare 800">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openOrderModal('Raket Yonex Nanoflare 800', 2750000)">
+                                <i class="fas fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Raket Badminton</div>
+                        <h3 class="product-title">Raket Yonex Nanoflare 800</h3>
+                        <p class="product-description">Raket super ringan dengan speed-oriented design. Dilengkapi Sonic
+                            Flare System untuk kecepatan pukulan maksimal.</p>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span>(112 Reviews)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price-original">Rp 3.100.000</span>
+                                <span class="price-current">Rp 2.750.000</span>
+                            </div>
+                            <button class="btn-order" onclick="openOrderModal('Raket Yonex Nanoflare 800', 2750000)">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 9: Sepatu Yonex -->
+                <article class="product-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="product-badge">Best Seller</div>
+                    <div class="product-image">
+                        <img src="images/products/sepatu-yonex.jpeg" alt="Sepatu Yonex Power Cushion 65Z3">
+                        <div class="product-overlay">
+                            <button class="quick-view"
+                                onclick="openOrderModal('Sepatu Yonex Power Cushion 65Z3', 1850000)">
+                                <i class="fas fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Sepatu Badminton</div>
+                        <h3 class="product-title">Sepatu Yonex Power Cushion 65Z3</h3>
+                        <p class="product-description">Sepatu profesional dengan Power Cushion+ untuk kenyamanan dan
+                            Power Graphite Plate untuk stabilitas gerakan cepat.</p>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span>(156 Reviews)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price-original">Rp 2.100.000</span>
+                                <span class="price-current">Rp 1.850.000</span>
+                            </div>
+                            <button class="btn-order"
+                                onclick="openOrderModal('Sepatu Yonex Power Cushion 65Z3', 1850000)">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 10: Grip Yonex -->
+                <article class="product-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-badge hot">Hot Deal</div>
+                    <div class="product-image">
+                        <img src="images/products/grip-yonex.webp" alt="Yonex Super Grap Overgrip">
+                        <div class="product-overlay">
+                            <button class="quick-view"
+                                onclick="openOrderModal('Yonex Super Grap Overgrip (3 pcs)', 85000)">
+                                <i class="fas fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Aksesoris</div>
+                        <h3 class="product-title">Yonex Super Grap Overgrip (3 pcs)</h3>
+                        <p class="product-description">Overgrip premium dengan permukaan tacky untuk pegangan lebih
+                            kuat. Anti-slip dan menyerap keringat dengan baik.</p>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span>(234 Reviews)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price-original">Rp 120.000</span>
+                                <span class="price-current">Rp 85.000</span>
+                            </div>
+                            <button class="btn-order"
+                                onclick="openOrderModal('Yonex Super Grap Overgrip (3 pcs)', 85000)">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 11: Senar Badminton -->
+                <article class="product-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="product-badge">Popular</div>
+                    <div class="product-image">
+                        <img src="images/products/senar-bg65.webp" alt="Senar Yonex BG65">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openOrderModal('Senar Yonex BG65 (10m)', 95000)">
+                                <i class="fas fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Senar Raket</div>
+                        <h3 class="product-title">Senar Yonex BG65 (10m)</h3>
+                        <p class="product-description">Senar all-round paling populer dengan durabilitas tinggi. Cocok
+                            untuk semua level pemain, dari pemula hingga profesional.</p>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span>(189 Reviews)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price-original">Rp 125.000</span>
+                                <span class="price-current">Rp 95.000</span>
+                            </div>
+                            <button class="btn-order" onclick="openOrderModal('Senar Yonex BG65 (10m)', 95000)">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 12: Net Badminton -->
+                <article class="product-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="product-badge new">New</div>
+                    <div class="product-image">
+                        <img src="images/products/net-badminton.jpg" alt="Net Badminton Profesional">
+                        <div class="product-overlay">
+                            <button class="quick-view"
+                                onclick="openOrderModal('Net Badminton Profesional (Standard BWF)', 450000)">
+                                <i class="fas fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Perlengkapan Lapangan</div>
+                        <h3 class="product-title">Net Badminton Profesional</h3>
+                        <p class="product-description">Net badminton standar BWF dengan material nilon berkualitas
+                            tinggi. Ukuran 6.1m x 0.76m dengan mesh yang presisi.</p>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span>(52 Reviews)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price-original">Rp 600.000</span>
+                                <span class="price-current">Rp 450.000</span>
+                            </div>
+                            <button class="btn-order"
+                                onclick="openOrderModal('Net Badminton Profesional (Standard BWF)', 450000)">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 13: Kaos Kaki -->
+                <article class="product-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="product-badge">Popular</div>
+                    <div class="product-image">
+                        <img src="images/products/kaos-kaki.jpg" alt="Kaos Kaki Badminton Yonex">
+                        <div class="product-overlay">
+                            <button class="quick-view"
+                                onclick="openOrderModal('Kaos Kaki Yonex Sport (3 Pasang)', 125000)">
+                                <i class="fas fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Aksesoris</div>
+                        <h3 class="product-title">Kaos Kaki Yonex Sport (3 Pasang)</h3>
+                        <p class="product-description">Kaos kaki khusus olahraga dengan bantalan tebal di area tumit dan
+                            jari kaki. Anti bakteri dan menyerap keringat.</p>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span>(98 Reviews)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price-original">Rp 165.000</span>
+                                <span class="price-current">Rp 125.000</span>
+                            </div>
+                            <button class="btn-order"
+                                onclick="openOrderModal('Kaos Kaki Yonex Sport (3 Pasang)', 125000)">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 14: Wristband -->
+                <article class="product-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-badge hot">Hot</div>
+                    <div class="product-image">
+                        <img src="images/products/wristband.jpeg" alt="Wristband Victor">
+                        <div class="product-overlay">
+                            <button class="quick-view"
+                                onclick="openOrderModal('Wristband Victor Premium (2 pcs)', 75000)">
+                                <i class="fas fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Aksesoris</div>
+                        <h3 class="product-title">Wristband Victor Premium (2 pcs)</h3>
+                        <p class="product-description">Wristband premium dengan bahan cotton elastis yang nyaman.
+                            Menyerap keringat dengan baik untuk performa optimal.</p>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span>(76 Reviews)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price-original">Rp 100.000</span>
+                                <span class="price-current">Rp 75.000</span>
+                            </div>
+                            <button class="btn-order"
+                                onclick="openOrderModal('Wristband Victor Premium (2 pcs)', 75000)">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 15: Celana Pendek -->
+                <article class="product-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="product-badge new">New</div>
+                    <div class="product-image">
+                        <img src="images/products/celana-lining.jpg" alt="Celana Badminton Li-Ning">
+                        <div class="product-overlay">
+                            <button class="quick-view"
+                                onclick="openOrderModal('Celana Pendek Li-Ning Competition', 285000)">
+                                <i class="fas fa-eye"></i> Quick View
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Pakaian Badminton</div>
+                        <h3 class="product-title">Celana Pendek Li-Ning Competition</h3>
+                        <p class="product-description">Celana pendek kompetisi dengan teknologi AT DRY untuk kenyamanan
+                            maksimal. Ringan dan tidak membatasi gerakan.</p>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span>(64 Reviews)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price-original">Rp 350.000</span>
+                                <span class="price-current">Rp 285.000</span>
+                            </div>
+                            <button class="btn-order"
+                                onclick="openOrderModal('Celana Pendek Li-Ning Competition', 285000)">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images">
+                    <div class="about-img-main">
+                        <img src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?w=500&h=600&fit=crop"
+                            alt="Shuttle Pro Store">
+                    </div>
+                    <div class="about-img-secondary">
+                        <img src="https://images.unsplash.com/photo-1613918431703-aa50889e3be9?w=300&h=200&fit=crop"
+                            alt="Badminton Equipment">
+                    </div>
+                    <div class="about-experience">
+                        <span class="exp-number">10+</span>
+                        <span class="exp-text">Tahun Pengalaman</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-badge">Tentang Kami</span>
+                    <h2>Mengapa Memilih <span class="gradient-text">Shuttle Pro?</span></h2>
+                    <p class="about-text">Shuttle Pro adalah toko online perlengkapan badminton terpercaya yang telah
+                        melayani ribuan pelanggan di seluruh Indonesia. Kami berkomitmen menyediakan produk berkualitas
+                        dengan harga terjangkau.</p>
+
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="about-feature-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="about-feature-content">
+                                <h4>Produk Original & Bergaransi</h4>
+                                <p>Semua produk kami 100% original dengan garansi resmi dari brand</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="about-feature-content">
+                                <h4>Harga Kompetitif</h4>
+                                <p>Dapatkan harga terbaik dengan berbagai promo menarik</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="about-feature-content">
+                                <h4>Konsultasi Gratis</h4>
+                                <p>Tim ahli kami siap membantu memilih produk yang tepat</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-phone"></i>
+                        Hubungi Kami
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section class="order-section" id="order">
+        <div class="container">
+            <div class="order-container">
+                <div class="order-info">
+                    <span class="section-badge">Pesan Sekarang</span>
+                    <h2>Cara <span class="gradient-text">Order</span> Mudah</h2>
+                    <p>Pesan produk badminton favorit Anda dengan mudah melalui form di samping atau langsung via
+                        WhatsApp</p>
+
+                    <div class="order-steps">
+                        <div class="order-step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Pilih Produk</h4>
+                                <p>Pilih produk yang Anda inginkan dari katalog kami</p>
+                            </div>
+                        </div>
+                        <div class="order-step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Isi Form Order</h4>
+                                <p>Lengkapi data diri dan alamat pengiriman</p>
+                            </div>
+                        </div>
+                        <div class="order-step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Konfirmasi via WhatsApp</h4>
+                                <p>Kami akan menghubungi Anda untuk konfirmasi</p>
+                            </div>
+                        </div>
+                        <div class="order-step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h4>Produk Dikirim</h4>
+                                <p>Pesanan dikirim dan Anda terima dalam 1-3 hari</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="order-form-wrapper">
+                    <form class="order-form" id="orderForm">
+                        <h3><i class="fas fa-shopping-bag"></i> Form Pemesanan</h3>
+
+                        <div class="form-group">
+                            <label for="customerName">
+                                <i class="fas fa-user"></i> Nama Lengkap
+                            </label>
+                            <input type="text" id="customerName" name="customerName" placeholder="Masukkan nama lengkap"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customerPhone">
+                                <i class="fas fa-phone"></i> Nomor WhatsApp
+                            </label>
+                            <input type="tel" id="customerPhone" name="customerPhone" placeholder="Contoh: 08123456789"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customerEmail">
+                                <i class="fas fa-envelope"></i> Email (Opsional)
+                            </label>
+                            <input type="email" id="customerEmail" name="customerEmail" placeholder="email@contoh.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="productSelect">
+                                <i class="fas fa-box"></i> Pilih Produk
+                            </label>
+                            <select id="productSelect" name="productSelect" required>
+                                <option value="">-- Pilih Produk --</option>
+                                <optgroup label="Raket Badminton">
+                                    <option value="Raket Yonex Astrox 99 Pro - Rp 2.850.000">Raket Yonex Astrox 99 Pro -
+                                        Rp 2.850.000</option>
+                                    <option value="Raket Victor Thruster K Ryuga - Rp 2.450.000">Raket Victor Thruster K
+                                        Ryuga - Rp 2.450.000</option>
+                                    <option value="Raket Li-Ning Axforce 80 - Rp 2.350.000">Raket Li-Ning Axforce 80 -
+                                        Rp 2.350.000</option>
+                                    <option value="Raket Yonex Nanoflare 800 - Rp 2.750.000">Raket Yonex Nanoflare 800 -
+                                        Rp 2.750.000</option>
+                                </optgroup>
+                                <optgroup label="Sepatu Badminton">
+                                    <option value="Sepatu Victor A960 - Rp 1.650.000">Sepatu Victor A960 - Rp 1.650.000
+                                    </option>
+                                    <option value="Sepatu Yonex Power Cushion 65Z3 - Rp 1.850.000">Sepatu Yonex Power
+                                        Cushion 65Z3 - Rp 1.850.000</option>
+                                </optgroup>
+                                <optgroup label="Shuttlecock">
+                                    <option value="Shuttlecock RSL Supreme - Rp 185.000">Shuttlecock RSL Supreme (1
+                                        Slop) - Rp 185.000</option>
+                                </optgroup>
+                                <optgroup label="Tas & Perlengkapan">
+                                    <option value="Tas Li-Ning 9 in 1 Thermal - Rp 750.000">Tas Li-Ning 9 in 1 Thermal -
+                                        Rp 750.000</option>
+                                    <option value="Net Badminton Profesional - Rp 450.000">Net Badminton Profesional
+                                        (BWF) - Rp 450.000</option>
+                                </optgroup>
+                                <optgroup label="Pakaian Badminton">
+                                    <option value="Jersey Victor Team Indonesia - Rp 450.000">Jersey Victor Team
+                                        Indonesia - Rp 450.000</option>
+                                    <option value="Celana Pendek Li-Ning Competition - Rp 285.000">Celana Pendek Li-Ning
+                                        Competition - Rp 285.000</option>
+                                </optgroup>
+                                <optgroup label="Aksesoris">
+                                    <option value="Yonex Super Grap Overgrip (3 pcs) - Rp 85.000">Yonex Super Grap
+                                        Overgrip (3 pcs) - Rp 85.000</option>
+                                    <option value="Senar Yonex BG65 (10m) - Rp 95.000">Senar Yonex BG65 (10m) - Rp
+                                        95.000</option>
+                                    <option value="Kaos Kaki Yonex Sport (3 Pasang) - Rp 125.000">Kaos Kaki Yonex Sport
+                                        (3 Pasang) - Rp 125.000</option>
+                                    <option value="Wristband Victor Premium (2 pcs) - Rp 75.000">Wristband Victor
+                                        Premium (2 pcs) - Rp 75.000</option>
+                                </optgroup>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="quantity">
+                                <i class="fas fa-hashtag"></i> Jumlah
+                            </label>
+                            <input type="number" id="quantity" name="quantity" min="1" value="1" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customerAddress">
+                                <i class="fas fa-map-marker-alt"></i> Alamat Lengkap
+                            </label>
+                            <textarea id="customerAddress" name="customerAddress" rows="3"
+                                placeholder="Masukkan alamat lengkap pengiriman" required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="notes">
+                                <i class="fas fa-sticky-note"></i> Catatan (Opsional)
+                            </label>
+                            <textarea id="notes" name="notes" rows="2"
+                                placeholder="Catatan tambahan (ukuran, warna, dll)"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fab fa-whatsapp"></i>
+                            Order via WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Testimoni</span>
+                <h2>Apa Kata <span class="gradient-text">Pelanggan Kami</span></h2>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Pelayanan sangat memuaskan! Raket yang saya pesan original dan
+                        pengiriman cepat. Recommended banget!"</p>
+                    <div class="testimonial-author">
+                        <img src="images/testimonials/customer1.jpg" alt="Mohammad Ahsan">
+                        <div>
+                            <h4>Mohammad Ahsan</h4>
+                            <span>Palembang</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Sudah 3x order di Shuttle Pro, selalu puas dengan kualitas produk dan
+                        harganya. CS juga ramah dan responsif!"</p>
+                    <div class="testimonial-author">
+                        <img src="images/testimonials/customer2.webp" alt="Hendra Setiawan">
+                        <div>
+                            <h4>Hendra Setiawan</h4>
+                            <span>Pemalang</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">"Sepatu Victor yang saya beli sangat nyaman dan pas. Harga lebih murah
+                        dari toko offline. Terima kasih Shuttle Pro!"</p>
+                    <div class="testimonial-author">
+                        <img src="images/testimonials/customer3.webp" alt="Kevin Sanjaya">
+                        <div>
+                            <h4>Kevin Sanjaya</h4>
+                            <span>Banyuwangi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-badge">Hubungi Kami</span>
+                    <h2>Ada Pertanyaan? <span class="gradient-text">Hubungi Kami</span></h2>
+                    <p>Tim kami siap membantu Anda 24/7. Jangan ragu untuk menghubungi kami!</p>
+
+                    <div class="contact-cards">
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-detail">
+                                <h4>WhatsApp</h4>
+                                <a href="https://wa.me/6282245091996">+62 822-4509-1996</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-detail">
+                                <h4>Email</h4>
+                                <a href="mailto:info@shuttlepro.id">info@shuttlepro.id</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-detail">
+                                <h4>Alamat</h4>
+                                <span>Jl. Badminton Raya No. 123, Jakarta Selatan 12345</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-detail">
+                                <h4>Jam Operasional</h4>
+                                <span>Senin - Sabtu: 09:00 - 21:00 WIB</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.2904!2d106.8272!3d-6.2297!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMTMnNDcuMSJTIDEwNsKwNDknMzcuOSJF!5e0!3m2!1sid!2sid!4v1234567890"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <i class="fas fa-shuttlecock"></i>
+                        <span>Shuttle<span class="highlight">Pro</span></span>
+                    </a>
+                    <p>Toko online perlengkapan badminton terlengkap dan terpercaya di Indonesia. Menyediakan produk
+                        original dengan harga terjangkau.</p>
+                    <div class="footer-payment">
+                        <span>Metode Pembayaran:</span>
+                        <div class="payment-icons">
+                            <i class="fab fa-cc-visa"></i>
+                            <i class="fab fa-cc-mastercard"></i>
+                            <i class="fas fa-university"></i>
+                            <i class="fas fa-wallet"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#products">Produk</a></li>
+                        <li><a href="#about">Tentang Kami</a></li>
+                        <li><a href="#order">Order</a></li>
+                        <li><a href="#contact">Kontak</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Kategori</h4>
+                    <ul>
+                        <li><a href="#products">Raket Badminton</a></li>
+                        <li><a href="#products">Sepatu Badminton</a></li>
+                        <li><a href="#products">Shuttlecock</a></li>
+                        <li><a href="#products">Tas Badminton</a></li>
+                        <li><a href="#products">Pakaian Badminton</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Dapatkan info promo dan produk terbaru langsung ke email Anda!</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Anda">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Shuttle Pro. Katalog Badminton Online.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Order Modal -->
+    <div class="modal" id="orderModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeOrderModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header">
+                <i class="fas fa-shopping-cart"></i>
+                <h3>Order Produk</h3>
+            </div>
+            <div class="modal-body">
+                <div class="modal-product">
+                    <h4 id="modalProductName">Nama Produk</h4>
+                    <p class="modal-price" id="modalProductPrice">Rp 0</p>
+                </div>
+                <form id="quickOrderForm">
+                    <div class="form-group">
+                        <label><i class="fas fa-user"></i> Nama Lengkap</label>
+                        <input type="text" id="quickName" required placeholder="Masukkan nama lengkap">
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-phone"></i> No. WhatsApp</label>
+                        <input type="tel" id="quickPhone" required placeholder="082245091996">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label><i class="fas fa-hashtag"></i> Jumlah</label>
+                            <input type="number" id="quickQty" min="1" value="1" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-map-marker-alt"></i> Alamat</label>
+                        <textarea id="quickAddress" required placeholder="Alamat lengkap pengiriman"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i class="fab fa-whatsapp"></i> Order via WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/6282245091996?text=Halo%20Shuttle%20Pro%2C%20saya%20tertarik%20dengan%20produk%20badminton%20Anda"
+        class="floating-whatsapp" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span>Chat Kami</span>
+    </a>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
